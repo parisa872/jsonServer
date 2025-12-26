@@ -1,0 +1,674 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "title": "فیلیموتور",
+      "href": "#",
+      "src": "./image/icon/fire.png",
+      "alt": "search"
+    },
+    {
+      "id": 2,
+      "title": "فیلیمومدرسه",
+      "href": "#",
+      "src": "./image/icon/triangle.png",
+      "alt": "search"
+    },
+    {
+      "id": 3,
+      "title": "جستجو",
+      "href": "#",
+      "src": "./image/icon/search.png",
+      "alt": "search"
+    }
+  ],
+  "logo": [
+    {
+      "id": 1,
+      "src": "./image/logo/logo.svg",
+      "alt": "logo"
+    }
+  ],
+  "buttons": [
+    {
+      "id": 1,
+      "title": "خرید اشتراک",
+      "alt": "shop",
+      "src": "./image/icon/shop.png"
+    },
+    {
+      "id": 2,
+      "title": "ورود"
+    }
+  ],
+  "slider": [
+    {
+      "id": 1,
+      "src": "./image/slider/slider-1.webp",
+      "alt": "slider"
+    },
+    {
+      "id": 2,
+      "src": "./image/slider/slider-2.webp",
+      "alt": "slider"
+    },
+    {
+      "id": 3,
+      "src": "./image/slider/slider-3.webp",
+      "alt": "slider"
+    },
+    {
+      "id": 4,
+      "src": "./image/slider/slider-4.webp",
+      "alt": "slider"
+    },
+    {
+      "id": 5,
+      "src": "./image/slider/slider-5.webp",
+      "alt": "slider"
+    }
+  ],
+  "up1": [
+    {
+      "id": 1,
+      "title": "با فیلیمو بی وقفه فیلم ببین"
+    },
+    {
+      "id": 2,
+      "title": "کنترل همیشه دست توست!"
+    }
+  ],
+  "up2": [
+    {
+      "id": 1,
+      "title": "✔ 1000 اپیزود فیلم و سریال برای تماشا داری"
+    },
+    {
+      "id": 2,
+      "title": "✔ میتونی دانلود کنی بعد بدون اینترنت نماشا کنی"
+    },
+    {
+      "id": 3,
+      "title": "✔ میتونی یک عضو نماشای کودک بسازی"
+    }
+  ],
+  "up3": [
+    {
+      "id": 1,
+      "title": "خرید اشتراک و نماشا"
+    },
+    {
+      "id": 2,
+      "title": "تخفیف ویژه برای کاربران جدید"
+    }
+  ],
+  "tabligh": [
+    {
+      "id": 1,
+      "src": "./image/tabligh/tabligh.webp",
+      "alt": "tabligh"
+    }
+  ],
+  "su": [
+    {
+      "id": 1,
+      "title": "تماشای فیلیمو با همه دستگاها"
+    },
+    {
+      "id": 2,
+      "title": "می‌توانید فیلیمو را به صورت هم‌زمان روی 3 دستگاه مختلف مثل موبایل، تبلت، لپ‌تاپ، تلویزیون و... تماشا کنید."
+    }
+  ],
+  "il": [
+    {
+      "id": 1,
+      "title": "کامپیوتر و لپ تاپ"
+    },
+    {
+      "id": 2,
+      "title": "windows PC - MacOS - Chorom OS"
+    }
+  ],
+  "il1": [
+    {
+      "id": 1,
+      "title": "مویابل و تبلت"
+    },
+    {
+      "id": 2,
+      "title": "Android Phone & Tablets - Iphone and Ipad - Amazon Fire Tablets"
+    }
+  ],
+  "il2": [
+    {
+      "id": 1,
+      "title": "کنسول‌های بازی (Browser)"
+    },
+    {
+      "id": 2,
+      "title": "Xbox Series S - Xbox Seris X - PS5 - PS4"
+    }
+  ],
+  "giu": [
+    {
+      "id": 1,
+      "title": "خرید اشتراک و تماشا",
+      "src": "./image/icon/shop.png"
+    }
+  ],
+  "tabligh2": [
+    {
+      "id": 1,
+      "src": "./image/tabligh/tabligh2.webp",
+      "alt": "tabligh"
+    }
+  ],
+  "bir": [
+    {
+      "id": 1,
+      "title": "چطور با تلویزیون، فیلیمو تماشا کنم؟"
+    },
+    {
+      "id": 2,
+      "title": "ما برای راحتی شما و تماشای فیلیمو روی تلویزیون‌های مختلف 6 روش را فراهم کردیم. هرکدام از این 6 روش یک ویدیو آموزشی دارند که می‌توانید از لینک زیر، آن‌ها را تماشا کنید و روشی که با تلویزیون شما سازگار است را انتخاب کنید."
+    }
+  ],
+  "iky": [
+    {
+      "id": 1,
+      "title": "تلوزیون"
+    },
+    {
+      "id": 2,
+      "title": "Amazon Fire TV - LG TVs - Chrome Cast - Apple TV - Android TV devices - Samsung"
+    }
+  ],
+  "iky2": [
+    {
+      "id": 1,
+      "title": "اندروید تی‌وی"
+    },
+    {
+      "id": 2,
+      "title": "NVIDIA - amazon - xiaomi - minix - skystream - turewell - ematic - humax - matricom"
+    }
+  ],
+  "och": [
+    {
+      "id": 1,
+      "title": "ویدیوهای آموزشی تماشا با تلویزیون >"
+    }
+  ],
+  "free": [
+    {
+      "id": 1,
+      "title": "محتواهای رایگان"
+    }
+  ],
+  "fs": [
+    {
+      "id": 1,
+      "title": "پایتخت",
+      "src": "./image/free/free.webp",
+      "alt": "free"
+    },
+    {
+      "id": 2,
+      "title": "عقرب",
+      "src": "./image/free/free2.webp",
+      "alt": "free"
+    },
+    {
+      "id": 3,
+      "title": "ملکه گدایان",
+      "src": "./image/free/free3.webp",
+      "alt": "free"
+    },
+    {
+      "id": 4,
+      "title": "ویرانگر",
+      "src": "./image/free/free4.webp",
+      "alt": "free"
+    },
+    {
+      "id": 5,
+      "title": "شاهرگ",
+      "src": "./image/free/free5.webp",
+      "alt": "free"
+    },
+    {
+      "id": 6,
+      "title": "بالشها",
+      "src": "./image/free/free6.webp",
+      "alt": "free"
+    },
+    {
+      "id": 7,
+      "title": "حماسه در شیلر",
+      "src": "./image/free/free7.webp",
+      "alt": "free"
+    },
+    {
+      "id": 8,
+      "title": "راز دشت تاران",
+      "src": "./image/free/free8.webp",
+      "alt": "free"
+    },
+    {
+      "id": 9,
+      "title": "چپ دست",
+      "src": "./image/free/free9.webp",
+      "alt": "free"
+    },
+    {
+      "id": 10,
+      "title": "شب های مافیای 2",
+      "src": "./image/free/free10.webp",
+      "alt": "free"
+    },
+    {
+      "id": 11,
+      "title": "مردم معمولی",
+      "src": "./image/free/free11.webp",
+      "alt": "free"
+    },
+    {
+      "id": 12,
+      "title": "دیرین دیرین",
+      "src": "./image/free/free12.webp",
+      "alt": "free"
+    },
+    {
+      "id": 13,
+      "title": "سالهای دور از خانه",
+      "src": "./image/free/free13.webp",
+      "alt": "free"
+    },
+    {
+      "id": 14,
+      "title": "زهر عسل",
+      "src": "./image/free/free14.webp",
+      "alt": "free"
+    },
+    {
+      "id": 15,
+      "title": "پنجه در خاک",
+      "src": "./image/free/free15.webp",
+      "alt": "free"
+    }
+  ],
+  "kid": [
+    {
+      "id": 1,
+      "src": "./image/kid/kid.webp",
+      "alt": "kid"
+    }
+  ],
+  "msk": [
+    {
+      "id": 1,
+      "title": "دنیایی متنوع از فیلم و کارتون‌های کودکانه"
+    },
+    {
+      "id": 2,
+      "title": "ساخت فیلیمو کودک این امکان را میدهد که با انتخواب سن فرزندتان یک فضاب امن برای تماشای کودک بسازید یعنی محتوای سن خودش را ببیند و به بقیه فیلم و سریال ها دسترسی نداشته باشد."
+    }
+  ],
+  "msk2": [
+    {
+      "id": 1,
+      "title": "فیلیمو کودک بساز",
+      "href": "#"
+    },
+    {
+      "id": 2,
+      "title": "تماشای فیلیمو کودک",
+      "href": "#"
+    }
+  ],
+  "cinema": [
+    {
+      "id": 1,
+      "title": "سینما آنلاین فیلیمو"
+    }
+  ],
+  "cinema1": [
+    {
+      "id": 1,
+      "title": "✔ فیلم های روز سینمای ایران را از خانه تماشا می کنید."
+    },
+    {
+      "id": 2,
+      "title": "✔ با بلیط اکران انلاین 8 ساعت فرصت تناشا دارید"
+    },
+    {
+      "id": 3,
+      "title": "✔ با خرید یم بلیط با همه خانواده فیلم می بینید."
+    }
+  ],
+  "cinema2": [
+    {
+      "id": 1,
+      "title": "هفتاد سی",
+      "director": "کارگردان: بهرام افشاری",
+      "genre": "کمدی",
+      "genre1": "درام",
+      "buy": "خرید بلیت",
+      "screen": "اکران انلاین",
+      "src": "./image/cinema/cinema1.webp",
+      "alt": "cinema"
+    }
+  ],
+  "cinema3": [
+    {
+      "id": 1,
+      "title": "فصل ماهی سفید",
+      "director": "کارگردان: قربان نجفی",
+      "genre": "درام",
+      "genre1": "خانوادگی",
+      "buy": "خرید بلیت",
+      "screen": "اکران انلاین",
+      "src": "./image/cinema/cinema2.webp",
+      "alt": "cinema"
+    }
+  ],
+  "cinema4": [
+    {
+      "id": 1,
+      "title": "روایت ناتمام سیما",
+      "director": "کارگردان: علیرضا صمدی",
+      "genre": "درام",
+      "genre1": "خانوادگی",
+      "buy": "خرید بلیت",
+      "screen": "اکران انلاین",
+      "src": "./image/cinema/cinema3.webp",
+      "alt": "cinema"
+    }
+  ],
+  "cinema5": [
+    {
+      "id": 1,
+      "title": "زودپز",
+      "director": "کارگردان: رامد جوان",
+      "genre": "کمدی",
+      "genre1": "خانوادگی",
+      "buy": "خرید بلیت",
+      "screen": "اکران انلاین",
+      "src": "./image/cinema/cinema4.webp",
+      "alt": "cinema"
+    }
+  ],
+  "opinion": [
+    {
+      "id": 1,
+      "title": "نظر کاربران بعد از تماشای فیلیمو"
+    }
+  ],
+  "opinion2": [
+    {
+      "id": 1,
+      "title": "ستایش",
+      "title1": "عالیییبیبیییییییی پیشنهاد میکنم نصب کنید فیلم های رایگان هم داره پس نصب کنید 🤗🤗",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 2,
+      "title": "RAMTIN",
+      "title1": "عالیه خیلی فیلم و سریال هاب قشنگی داره",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 3,
+      "title": "نیکاکاوند",
+      "title1": "واقعا غالیه خیلی برنامه عالیه من 5 سال این برنامه رو دارم درسته یکم اشتراکش خوبه ولی هنوزم گرونه ولی اینترنتش نیم بهاست ممنون ار برنامه خوبتون",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 4,
+      "title": "aref",
+      "title1": "خیلی برنامه خوبی هست ولی سریال های خوبی داره",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 5,
+      "title": "ابوالفضل.خورسی",
+      "title1": "بسیار خوب و مناسب برای فیلم دیدن و انجام کاری های روزمره. نسبت به سایر اندروید باکس ها و نسبت ب قیمتش خیلی مناسبه",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 6,
+      "title": "محسن.مرصاد",
+      "title1": "ینی حرف نداره فقط کافیه اشتراکشو فعال کنی میتونی کل فیلم و سریال هارو راحت تماشا کنی",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 7,
+      "title": "Manidriver",
+      "title1": "فیلیمو راضیوم ازت😍😍",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 8,
+      "title": "Mostafa",
+      "title1": "از وقتی فیلیمو نصب کردم دیگه نلوزیون نگا نمیکنم",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 9,
+      "title": "fatemehfarahmandfar6",
+      "title1": "فیلیمو عالی من از فیلیمو رازی هستم❤❤😍🤩😘❤🍓",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    },
+    {
+      "id": 10,
+      "title": "آوا",
+      "title1": "خیلی خوب بود من راحت فیِلمی را که دوست داشتمو دانلود میکردم وغیر از دانلود راحت میتونستم فیلموببینم درهرحال راضیم ازاین برنامه",
+      "src": "./image/opinion/opinion1.webp",
+      "src2": "./image/opinion/opinion2.webp",
+      "alt": "opinion"
+    }
+  ],
+  "footer": [
+    {
+      "id": 1,
+      "src": "./image/footer/footer.webp",
+      "alt": "footer"
+    }
+  ],
+  "footer2": [
+    {
+      "id": 1,
+      "title": "✔ هزاران فیلم و سریال خارجی(دوبله و زیر نویس)"
+    },
+    {
+      "id": 2,
+      "title": "✔ هزاران انیمیشن و کارتون برای کودکان"
+    },
+    {
+      "id": 3,
+      "title": "✔ پشستیبانی 24 ساعته برای همراهی شما"
+    }
+  ],
+  "footer3": [
+    {
+      "id": 1,
+      "href": "#",
+      "title": "خرید اشتراک و تماشا",
+      "src": "./image/icon/shop.png"
+    }
+  ],
+  "final": [
+    {
+      "id": 1,
+      "title": "تماشا با تلوزیون"
+    },
+    {
+      "id": 2,
+      "title": "اپلیکیشن ها"
+    },
+    {
+      "id": 3,
+      "title": "تماس و پشتیبانی"
+    },
+    {
+      "id": 4,
+      "title": "فروشگاه"
+    },
+    {
+      "id": 5,
+      "title": "سایر لینک ها"
+    }
+  ],
+  "final2": [
+    {
+      "id": 1,
+      "title": "شبکه های اجتماعی"
+    }
+  ],
+  "acardeon": [
+    {
+      "id": 1,
+      "title": "سوالات متداول"
+    },
+    {
+      "id": 2,
+      "title": "سوال شابع دیگر کاربران شای برای شما پیش آمده باشد"
+    }
+  ],
+  "accordion": [
+    {
+      "id": 1,
+      "title1": "آیا میتوانم فیلم های موجود در فیلیمو را دانلود کنم؟",
+      "title2": "+",
+      "title3": "بله، شما می‌توانید همه فیلم‌ و سریال‌های فیلیمو را داخل خود اپلیکیشن فیلیمو دانلود کنید و برای زمان‌هایی که اینترنت ندارید یا در سفر، هواپیما و قطار آ‌ن‌ها را تماشا کنید. برای دانلود هم از طریق رایانه و هم از طریق خود اپلیکیشن فیلیمو می‌توانید اقدام‌کنید. برای جزییات بیشتر می‌توانید فیلم‌های آموزشی مربوط به دانلود از طریق سایت و دانلود از طریق  اپلیکیشن را تماشا کنید."
+    },
+    {
+      "id": 2,
+      "title1": "آیا فیلیمو برای خارج از ایران در دسترس است؟",
+      "title2": "+",
+      "title3": "خیر. درحال حاضر تماشای فیلیمو فقط در داخل کشور فعال است و امکان تماشا برای افراد خارج از کشور فعال نیست."
+    },
+    {
+      "id": 3,
+      "title1": "آیا برای تماشای فیلم‌های اکران آنلاین، باید اشتراک بخرم؟",
+      "title2": "+",
+      "title3": "تماشای فیلم‌های اکران آنلاین مانند تماشا در سینمای واقعی است؛ یعنی برای دیدن هر فیلم که در اکران آنلاین است باید بلیت تهیه کنید و به جای رفتن به سالن سینما، 8 ساعت فرصت دارید که آن فیلم را از داخل خانه تماشا کنید."
+    },
+    {
+      "id": 4,
+      "title1": "از کجا می‌توانم نرم‌افزار اندروید یا iOS فیلیمو را دانلود کنم؟",
+      "title2": "+",
+      "title3": "برای نصب نرم‌افزار اندرویدی فیلیمو می‌توانید ازطریق کافه بازار یا مایکت اقدام به دانلود کنید. یا می‌توانید روی گزینه روبرو بزنید و به‌طور مستقیم فایل نرم‌افزار را دریافت کنید. (دانلود مستقیم نرم‌افزار اندروید) برای دانلود نرم‌افزار iOS فیلیمو نیز کافیست روی گزینه روبرو بزنید و به‌طور مستقیم فایل نرم‌افزار را دریافت کنید. (دانلود مستقیم نرم‌افزار iOS)"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "title": "محبوب‌ترین‌های فیلیمو"
+    }
+  ],
+  "gallery1": [
+    {
+      "id": 1,
+      "title": "سریال"
+    }
+  ],
+  "gallery2": [
+    {
+      "id": 1,
+      "title": "فیلم"
+    }
+  ],
+  "gallery3": [
+    {
+      "id": 1,
+      "src": "./image/gallery/gallery.webp",
+      "alt": "gallery"
+    },
+    {
+      "id": 2,
+      "src": "./image/gallery/gallery1.webp",
+      "alt": "gallery"
+    },
+    {
+      "id": 3,
+      "src": "./image/gallery/gallery2.webp",
+      "alt": "gallery"
+    },
+    {
+      "id": 4,
+      "src": "./image/gallery/gallery3.webp",
+      "alt": "gallery"
+    },
+    {
+      "id": 5,
+      "src": "./image/gallery/gallery4.webp",
+      "alt": "gallery"
+    },
+    {
+      "id": 6,
+      "src": "./image/gallery/gallery5.webp",
+      "alt": "gallery"
+    }
+  ],
+  "gallery4": [
+    {
+      "id": 1,
+      "src": "./image/gallery/gallery6.png",
+      "alt": "gallery"
+    }
+  ],
+  "gallery5": [
+    {
+      "id": 1,
+      "title": "سلام بر علی پسر موسی"
+    },
+    {
+      "id": 2,
+      "title": "کارگردان: امین قدمی"
+    }
+  ],
+  "gallery6": [
+    {
+      "id": 1,
+      "title": "مستند"
+    }
+  ],
+  "gallery7": [
+    {
+      "id": 1,
+      "title": "قصه این فیلم راجع به یک چوپان است که گله اش را به چوپانی دیگر سپرده و خود به زائران امام رضا علیه السلام خدمت می کند. "
+    }
+  ],
+  "gallery8": [
+    {
+      "id": 1,
+      "title": "خرید اشتراک و تماشا",
+      "href": "#"
+    }
+  ],
+  "gallery9": [
+    {
+      "id": 1,
+      "title": "بالای ۱۵ سال - ۳۲ دقیقه - محصول ایران - ۱۳۹۴ - کیفیت HD"
+    }
+  ]
+}
